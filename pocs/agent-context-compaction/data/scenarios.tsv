@@ -1,0 +1,9 @@
+id	policy	owner	tool_rounds
+incident-01	삭제 작업은 승인 토큰 없이는 실행하지 않는다	검색플랫폼팀	12
+incident-02	개인정보 필드는 로그에 남기지 않는다	보안팀	14
+incident-03	외부 모델 타임아웃은 800ms로 제한한다	AI플랫폼팀	16
+incident-04	색인 전환은 canary 검증 뒤 수행한다	검색SRE팀	18
+incident-05	추천 결과는 재고 필터를 반드시 통과한다	추천팀	20
+incident-06	결제 관련 답변은 근거 문서를 인용한다	커머스팀	22
+incident-07	도구 재시도는 최대 두 번만 허용한다	에이전트팀	24
+incident-08	운영 변경은 변경 티켓과 연결한다	플랫폼팀	26
