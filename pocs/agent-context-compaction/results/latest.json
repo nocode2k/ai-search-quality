@@ -1,0 +1,7 @@
+{
+  "environment": {"java": "21", "timingRepeats": 2000},
+  "scenarios": 8,
+  "baseline": {"criticalFactRetentionRate": 0.000, "historyRecoverabilityRate": 0.000, "promptCharRatioToFullHistory": 0.264, "viewBuildP95Micros": 69.085, "viewBuildP99Micros": 166.719},
+  "experiment": {"criticalFactRetentionRate": 1.000, "historyRecoverabilityRate": 1.000, "promptCharRatioToFullHistory": 0.165, "viewBuildP95Micros": 61.584, "viewBuildP99Micros": 149.895},
+  "interpretation": "Synthetic offline memory-semantics test; no CTR/CVR or LLM answer-quality claim."
+}
