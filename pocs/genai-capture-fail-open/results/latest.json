@@ -1,0 +1,8 @@
+{
+  "environment": {"java": "21", "latencyType": "deterministic synthetic scenario"},
+  "workloads": 20,
+  "limits": {"inlineBytes": 10485760, "processBudgetBytes": 16777216},
+  "baseline": {"servingSuccessRate": 0.750, "servingP95Ms": 870.000, "servingP99Ms": 935.000, "analyticalRecordRate": 0.750, "fullBodyCaptureRate": 0.450, "metadataFallbackRate": 0.300},
+  "experiment": {"servingSuccessRate": 1.000, "servingP95Ms": 230.800, "servingP99Ms": 260.800, "analyticalRecordRate": 1.000, "fullBodyCaptureRate": 0.450, "metadataFallbackRate": 0.550},
+  "interpretation": "Offline architecture-semantics test; not production latency, quality, cost, CTR or CVR."
+}
