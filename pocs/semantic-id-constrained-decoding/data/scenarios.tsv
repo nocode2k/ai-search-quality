@@ -1,0 +1,7 @@
+scenario	favored	eligible	relevant
+in-stock	AAAA	AABA,ABAA,BAAB	AABA
+new-title	BBBB	BBBC,BBCA,CBBB	BBBC,CBBB
+no-conflict	CCCC	CCCC,CCCB,CCCA	CCCC,CCCB
+invalid-prefix	AAAA	CCCA,CCCC	CCCA
+score-mismatch	ABAA	ABAA,BAAA,BCAA	BCAA
+no-eligible	ABAB	-	-
